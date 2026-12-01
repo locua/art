@@ -448,3 +448,37 @@ question.
   * no corner lies near an edge it doesn't belong to.
 * Edges switch layer with butt ends, and corners get round joins, so no stray
   cap marks appear.
+
+---
+
+## v10 "Colony": the dot globe, made of ants
+
+`python make_poster_v10.py` writes to `output/v10/`.
+
+This returns to the bulging dot-globe look of the earlier posters, but every
+dot is now a minimal ant silhouette: three body ellipses, six bent legs and
+two antennae.
+
+* **The bulge.** The ants are laid out on a flat 22-across grid and every
+  point of every ant is pushed through the series lens (a smooth radial
+  magnification that swells the middle). Ants near the rim are foreshortened
+  like figures painted on a globe. The lens never folds the sheet over
+  itself, and the ants don't touch on the flat sheet, so they never touch
+  after warping either. Ants also grow toward the centre (14.6 mm at the
+  edges, 24.4 mm in the middle).
+* **The solid.** It is a dodecahedron, an exact orthographic wireframe in the
+  series green. Its view is searched for the most clearance between corners
+  and unrelated edges, away from every symmetry axis, and the figure is
+  rolled to stand on its lowest corner. It is drawn *under* the ants, so they
+  walk over it and break its lines: the ants are in front, the drawing is on
+  the paper, and the paper bulges.
+* **The Ouchi effect.** Inside the dodecahedron's outline every ant is turned
+  90°. A region defined only by a change in texture orientation tends to float
+  and slide against its surround when your eyes move (Hajime Ouchi, 1977).
+  So the solid gets a second, texture-only outline that sits over the bulge,
+  and the area *inside* the solid seems to hover in front of the globe.
+
+`colony_through_A2` is the strict series version, with the solid seen only
+through the ant bodies. Ant bodies are narrow windows, so it is much sparser.
+Other options: `--no-ouchi`, `--layer over`, `--cols`, `--magnify` and
+`--seed` (a different view).
